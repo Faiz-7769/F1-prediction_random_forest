@@ -1,0 +1,1841 @@
+Driver,DriverName,Team,QualiPosition,QualifyingTime,AvgLapTime,FastestLapTime,LapTimeStdDev,StartingCompound,TyreLifeStart,PitStopCount,TotalPitLoss,StraightLineSpeed,Sector3_AvgTime,Points_Last3,TeamPoints_Season,Weather_TrackTemp,Weather_WindSpeed
+4,"DriverNumber                                                          4
+BroadcastName                                                  L NORRIS
+Abbreviation                                                        NOR
+DriverId                                                         norris
+TeamName                                                        McLaren
+TeamColor                                                        FF8000
+TeamId                                                          mclaren
+FirstName                                                         Lando
+LastName                                                         Norris
+FullName                                                   Lando Norris
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         GBR
+Position                                                            1.0
+ClassifiedPosition                                                    1
+GridPosition                                                        1.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 01:26:33.291000
+Status                                                         Finished
+Points                                                             25.0
+Laps                                                               58.0
+Name: 4, dtype: object",McLaren,1.0,,89.5395,87.438,4.079568846543004,MEDIUM,1.0,1,0.0,316.0,32.665362,0,343,31.805405405405406,1.9006756756756753
+55,"DriverNumber                                                         55
+BroadcastName                                                   C SAINZ
+Abbreviation                                                        SAI
+DriverId                                                          sainz
+TeamName                                                        Ferrari
+TeamColor                                                        E80020
+TeamId                                                          ferrari
+FirstName                                                        Carlos
+LastName                                                          Sainz
+FullName                                                   Carlos Sainz
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         ESP
+Position                                                            2.0
+ClassifiedPosition                                                    2
+GridPosition                                                        3.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:05.832000
+Status                                                         Finished
+Points                                                             18.0
+Laps                                                               58.0
+Name: 55, dtype: object",Ferrari,2.0,,89.640051,87.765,4.156829136609043,MEDIUM,1.0,1,0.0,316.0,32.846758,0,406,31.805405405405406,1.9006756756756753
+16,"DriverNumber                                                         16
+BroadcastName                                                 C LECLERC
+Abbreviation                                                        LEC
+DriverId                                                        leclerc
+TeamName                                                        Ferrari
+TeamColor                                                        E80020
+TeamId                                                          ferrari
+FirstName                                                       Charles
+LastName                                                        Leclerc
+FullName                                                Charles Leclerc
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         MON
+Position                                                            3.0
+ClassifiedPosition                                                    3
+GridPosition                                                       19.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:31.928000
+Status                                                         Finished
+Points                                                             15.0
+Laps                                                               58.0
+Name: 16, dtype: object",Ferrari,3.0,,90.089982,88.018,4.431214769454405,MEDIUM,1.0,1,0.0,314.0,33.09331,0,406,31.805405405405406,1.9006756756756753
+44,"DriverNumber                                                         44
+BroadcastName                                                L HAMILTON
+Abbreviation                                                        HAM
+DriverId                                                       hamilton
+TeamName                                                       Mercedes
+TeamColor                                                        27F4D2
+TeamId                                                         mercedes
+FirstName                                                         Lewis
+LastName                                                       Hamilton
+FullName                                                 Lewis Hamilton
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         GBR
+Position                                                            4.0
+ClassifiedPosition                                                    4
+GridPosition                                                       16.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:36.483000
+Status                                                         Finished
+Points                                                             12.0
+Laps                                                               58.0
+Name: 44, dtype: object",Mercedes,4.0,,90.168517,87.278,4.870169895957121,HARD,1.0,1,0.0,315.0,33.043517,0,409,31.805405405405406,1.9006756756756753
+63,"DriverNumber                                                         63
+BroadcastName                                                 G RUSSELL
+Abbreviation                                                        RUS
+DriverId                                                        russell
+TeamName                                                       Mercedes
+TeamColor                                                        27F4D2
+TeamId                                                         mercedes
+FirstName                                                        George
+LastName                                                        Russell
+FullName                                                 George Russell
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         GBR
+Position                                                            5.0
+ClassifiedPosition                                                    5
+GridPosition                                                        6.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:37.538000
+Status                                                         Finished
+Points                                                             10.0
+Laps                                                               58.0
+Name: 63, dtype: object",Mercedes,5.0,,90.186706,88.195,4.205957116217469,MEDIUM,2.0,1,0.0,314.0,33.139844,0,409,31.805405405405406,1.9006756756756753
+1,"DriverNumber                                                          1
+BroadcastName                                              M VERSTAPPEN
+Abbreviation                                                        VER
+DriverId                                                 max_verstappen
+TeamName                                                Red Bull Racing
+TeamColor                                                        3671C6
+TeamId                                                         red_bull
+FirstName                                                           Max
+LastName                                                     Verstappen
+FullName                                                 Max Verstappen
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         NED
+Position                                                            6.0
+ClassifiedPosition                                                    6
+GridPosition                                                        4.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:49.847000
+Status                                                         Finished
+Points                                                              8.0
+Laps                                                               58.0
+Name: 1, dtype: object",Red Bull Racing,6.0,,90.398931,87.765,5.512578308667861,MEDIUM,1.0,1,0.0,316.0,33.079775,0,0,31.805405405405406,1.9006756756756753
+10,"DriverNumber                                                         10
+BroadcastName                                                   P GASLY
+Abbreviation                                                        GAS
+DriverId                                                          gasly
+TeamName                                                         Alpine
+TeamColor                                                        0093cc
+TeamId                                                           alpine
+FirstName                                                        Pierre
+LastName                                                          Gasly
+FullName                                                   Pierre Gasly
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         FRA
+Position                                                            7.0
+ClassifiedPosition                                                    7
+GridPosition                                                        5.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:12.560000
+Status                                                         Finished
+Points                                                              6.0
+Laps                                                               58.0
+Name: 10, dtype: object",Alpine,7.0,,90.790534,89.212,4.0672500309889426,MEDIUM,1.0,1,0.0,306.0,33.362586,0,40,31.805405405405406,1.9006756756756753
+27,"DriverNumber                                                         27
+BroadcastName                                              N HULKENBERG
+Abbreviation                                                        HUL
+DriverId                                                     hulkenberg
+TeamName                                                   Haas F1 Team
+TeamColor                                                        B6BABD
+TeamId                                                             haas
+FirstName                                                          Nico
+LastName                                                     Hulkenberg
+FullName                                                Nico Hulkenberg
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         GER
+Position                                                            8.0
+ClassifiedPosition                                                    8
+GridPosition                                                        7.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:15.554000
+Status                                                         Finished
+Points                                                              4.0
+Laps                                                               58.0
+Name: 27, dtype: object",Haas F1 Team,8.0,,90.842155,89.152,4.079992211902285,MEDIUM,1.0,1,0.0,329.0,33.4895,0,0,31.805405405405406,1.9006756756756753
+14,"DriverNumber                                                         14
+BroadcastName                                                  F ALONSO
+Abbreviation                                                        ALO
+DriverId                                                         alonso
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                      Fernando
+LastName                                                         Alonso
+FullName                                                Fernando Alonso
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         ESP
+Position                                                            9.0
+ClassifiedPosition                                                    9
+GridPosition                                                        8.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:22.373000
+Status                                                         Finished
+Points                                                              2.0
+Laps                                                               58.0
+Name: 14, dtype: object",Aston Martin,9.0,,90.959724,87.948,5.085085380411406,MEDIUM,2.0,2,0.0,329.0,33.28481,0,280,31.805405405405406,1.9006756756756753
+81,"DriverNumber                                                         81
+BroadcastName                                                 O PIASTRI
+Abbreviation                                                        PIA
+DriverId                                                        piastri
+TeamName                                                        McLaren
+TeamColor                                                        FF8000
+TeamId                                                          mclaren
+FirstName                                                         Oscar
+LastName                                                        Piastri
+FullName                                                  Oscar Piastri
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         AUS
+Position                                                           10.0
+ClassifiedPosition                                                   10
+GridPosition                                                        2.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:23.821000
+Status                                                         Finished
+Points                                                              1.0
+Laps                                                               58.0
+Name: 81, dtype: object",McLaren,10.0,,90.984689,87.69,6.7916177237463184,MEDIUM,1.0,2,0.0,311.0,33.23262,0,343,31.805405405405406,1.9006756756756753
+23,"DriverNumber                                                         23
+BroadcastName                                                   A ALBON
+Abbreviation                                                        ALB
+DriverId                                                          albon
+TeamName                                                       Williams
+TeamColor                                                        64C4FF
+TeamId                                                         williams
+FirstName                                                     Alexander
+LastName                                                          Albon
+FullName                                                Alexander Albon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         THA
+Position                                                           11.0
+ClassifiedPosition                                                   11
+GridPosition                                                       18.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:11.251000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               57.0
+Name: 23, dtype: object",Williams,11.0,,91.307754,89.438,4.985245707086569,MEDIUM,1.0,1,0.0,314.0,33.711122,0,8,31.805405405405406,1.9006756756756753
+22,"DriverNumber                                                         22
+BroadcastName                                                 Y TSUNODA
+Abbreviation                                                        TSU
+DriverId                                                        tsunoda
+TeamName                                                             RB
+TeamColor                                                        6692FF
+TeamId                                                               rb
+FirstName                                                          Yuki
+LastName                                                        Tsunoda
+FullName                                                   Yuki Tsunoda
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         JPN
+Position                                                           12.0
+ClassifiedPosition                                                   12
+GridPosition                                                       11.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:14.738000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               57.0
+Name: 22, dtype: object",RB,12.0,,91.368929,89.2,5.1830670383045305,MEDIUM,1.0,1,0.0,310.0,33.648666,0,58,31.805405405405406,1.9006756756756753
+24,"DriverNumber                                                         24
+BroadcastName                                                    G ZHOU
+Abbreviation                                                        ZHO
+DriverId                                                           zhou
+TeamName                                                    Kick Sauber
+TeamColor                                                        52e252
+TeamId                                                           sauber
+FirstName                                                        Guanyu
+LastName                                                           Zhou
+FullName                                                    Guanyu Zhou
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         CHN
+Position                                                           13.0
+ClassifiedPosition                                                   13
+GridPosition                                                       15.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:17.304000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               57.0
+Name: 24, dtype: object",Kick Sauber,13.0,,91.413947,87.982,6.237632341627975,MEDIUM,1.0,2,0.0,313.0,33.387912,0,0,31.805405405405406,1.9006756756756753
+18,"DriverNumber                                                         18
+BroadcastName                                                  L STROLL
+Abbreviation                                                        STR
+DriverId                                                         stroll
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                         Lance
+LastName                                                         Stroll
+FullName                                                   Lance Stroll
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         CAN
+Position                                                           14.0
+ClassifiedPosition                                                   14
+GridPosition                                                       13.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:18.473000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               57.0
+Name: 18, dtype: object",Aston Martin,14.0,,91.346736,88.604,5.1975460333504495,MEDIUM,2.0,2,0.0,310.0,33.622526,0,280,31.805405405405406,1.9006756756756753
+61,"DriverNumber                              61
+BroadcastName                       J DOOHAN
+Abbreviation                             DOO
+DriverId                              doohan
+TeamName                              Alpine
+TeamColor                             0093cc
+TeamId                                alpine
+FirstName                               Jack
+LastName                              Doohan
+FullName                         Jack Doohan
+HeadshotUrl                             None
+CountryCode                              AUS
+Position                                15.0
+ClassifiedPosition                        15
+GridPosition                            17.0
+Q1                                       NaT
+Q2                                       NaT
+Q3                                       NaT
+Time                  0 days 00:00:26.555000
+Status                                Lapped
+Points                                   0.0
+Laps                                    57.0
+Name: 61, dtype: object",Alpine,15.0,,91.576245,89.121,5.119091807986695,MEDIUM,1.0,1,0.0,311.0,33.761982,0,40,31.805405405405406,1.9006756756756753
+20,"DriverNumber                                                         20
+BroadcastName                                               K MAGNUSSEN
+Abbreviation                                                        MAG
+DriverId                                                kevin_magnussen
+TeamName                                                   Haas F1 Team
+TeamColor                                                        B6BABD
+TeamId                                                             haas
+FirstName                                                         Kevin
+LastName                                                      Magnussen
+FullName                                                Kevin Magnussen
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         DEN
+Position                                                           16.0
+ClassifiedPosition                                                   16
+GridPosition                                                       14.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:17.597000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               57.0
+Name: 20, dtype: object",Haas F1 Team,16.0,,92.471719,85.637,7.251481525361328,MEDIUM,1.0,4,-100.411,317.0,33.809385,0,0,31.805405405405406,1.9006756756756753
+30,"DriverNumber                   30
+BroadcastName            L LAWSON
+Abbreviation                  LAW
+DriverId                   lawson
+TeamName                       RB
+TeamColor                  6692FF
+TeamId                         rb
+FirstName                    Liam
+LastName                   Lawson
+FullName              Liam Lawson
+HeadshotUrl                  None
+CountryCode                   NZL
+Position                     17.0
+ClassifiedPosition             17
+GridPosition                 12.0
+Q1                            NaT
+Q2                            NaT
+Q3                            NaT
+Time                          NaT
+Status                    Retired
+Points                        0.0
+Laps                         55.0
+Name: 30, dtype: object",RB,17.0,,92.308163,88.751,7.1687803879394325,MEDIUM,1.0,3,-93.052,309.0,33.609981,0,58,31.805405405405406,1.9006756756756753
+77,"DriverNumber                                                         77
+BroadcastName                                                  V BOTTAS
+Abbreviation                                                        BOT
+DriverId                                                         bottas
+TeamName                                                    Kick Sauber
+TeamColor                                                        52e252
+TeamId                                                           sauber
+FirstName                                                      Valtteri
+LastName                                                         Bottas
+FullName                                                Valtteri Bottas
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         FIN
+Position                                                           18.0
+ClassifiedPosition                                                    R
+GridPosition                                                        9.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               30.0
+Name: 77, dtype: object",Kick Sauber,18.0,,94.909333,89.482,12.734899632257735,MEDIUM,1.0,2,0.0,308.0,34.803766,0,0,31.805405405405406,1.9006756756756753
+43,"DriverNumber                        43
+BroadcastName              F COLAPINTO
+Abbreviation                       COL
+DriverId                     colapinto
+TeamName                      Williams
+TeamColor                       64C4FF
+TeamId                        williams
+FirstName                       Franco
+LastName                     Colapinto
+FullName              Franco Colapinto
+HeadshotUrl                       None
+CountryCode                        ARG
+Position                          19.0
+ClassifiedPosition                   R
+GridPosition                      20.0
+Q1                                 NaT
+Q2                                 NaT
+Q3                                 NaT
+Time                               NaT
+Status                         Retired
+Points                             0.0
+Laps                              26.0
+Name: 43, dtype: object",Williams,19.0,,95.016538,89.411,10.855300667345036,MEDIUM,1.0,2,0.0,313.0,35.489884,0,8,31.805405405405406,1.9006756756756753
+11,"DriverNumber                                                         11
+BroadcastName                                                   S PEREZ
+Abbreviation                                                        PER
+DriverId                                                          perez
+TeamName                                                Red Bull Racing
+TeamColor                                                        3671C6
+TeamId                                                         red_bull
+FirstName                                                        Sergio
+LastName                                                          Perez
+FullName                                                   Sergio Perez
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                         MEX
+Position                                                           20.0
+ClassifiedPosition                                                    R
+GridPosition                                                       10.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                                0.0
+Name: 11, dtype: object",Red Bull Racing,20.0,,,,,MEDIUM,1.0,0,0.0,,,0,0,31.805405405405406,1.9006756756756753
+1,"DriverNumber                                                          1
+BroadcastName                                              M VERSTAPPEN
+Abbreviation                                                        VER
+DriverId                                                 max_verstappen
+TeamName                                                Red Bull Racing
+TeamColor                                                        4781D7
+TeamId                                                         red_bull
+FirstName                                                           Max
+LastName                                                     Verstappen
+FullName                                                 Max Verstappen
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            1.0
+ClassifiedPosition                                                    1
+GridPosition                                                        3.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 01:24:38.241000
+Status                                                         Finished
+Points                                                             25.0
+Laps                                                               57.0
+Name: 1, dtype: object",Red Bull Racing,1.0,,89.091947,83.498,13.140033780970183,MEDIUM,1.0,2,0.0,310.0,25.945421,0,0,28.160402684563756,1.2510067114093961
+81,"DriverNumber                                                         81
+BroadcastName                                                 O PIASTRI
+Abbreviation                                                        PIA
+DriverId                                                        piastri
+TeamName                                                        McLaren
+TeamColor                                                        F47600
+TeamId                                                          mclaren
+FirstName                                                         Oscar
+LastName                                                        Piastri
+FullName                                                  Oscar Piastri
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            2.0
+ClassifiedPosition                                                    2
+GridPosition                                                        1.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:07.995000
+Status                                                         Finished
+Points                                                             18.0
+Laps                                                               57.0
+Name: 81, dtype: object",McLaren,2.0,,89.23221,82.996,13.755441785158602,MEDIUM,1.0,2,0.0,310.0,25.844771,0,343,28.160402684563756,1.2510067114093961
+55,"DriverNumber                                                         55
+BroadcastName                                                   C SAINZ
+Abbreviation                                                        SAI
+DriverId                                                          sainz
+TeamName                                                       Williams
+TeamColor                                                        1868DB
+TeamId                                                         williams
+FirstName                                                        Carlos
+LastName                                                          Sainz
+FullName                                                   Carlos Sainz
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            3.0
+ClassifiedPosition                                                    3
+GridPosition                                                        7.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:22.665000
+Status                                                         Finished
+Points                                                             15.0
+Laps                                                               57.0
+Name: 55, dtype: object",Williams,3.0,,89.489578,83.859,12.5835402552407,MEDIUM,1.0,2,0.0,309.0,26.051982,0,8,28.160402684563756,1.2510067114093961
+4,"DriverNumber                                                          4
+BroadcastName                                                  L NORRIS
+Abbreviation                                                        NOR
+DriverId                                                         norris
+TeamName                                                        McLaren
+TeamColor                                                        F47600
+TeamId                                                          mclaren
+FirstName                                                         Lando
+LastName                                                         Norris
+FullName                                                   Lando Norris
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            4.0
+ClassifiedPosition                                                    4
+GridPosition                                                        2.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:23.315000
+Status                                                         Finished
+Points                                                             12.0
+Laps                                                               57.0
+Name: 4, dtype: object",McLaren,4.0,,89.500982,83.197,13.314945317321367,MEDIUM,1.0,2,0.0,311.0,25.896333,0,343,28.160402684563756,1.2510067114093961
+12,"DriverNumber                                                         12
+BroadcastName                                               K ANTONELLI
+Abbreviation                                                        ANT
+DriverId                                                      antonelli
+TeamName                                                       Mercedes
+TeamColor                                                        00D7B6
+TeamId                                                         mercedes
+FirstName                                                          Kimi
+LastName                                                      Antonelli
+FullName                                                 Kimi Antonelli
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            5.0
+ClassifiedPosition                                                    5
+GridPosition                                                        5.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:28.317000
+Status                                                         Finished
+Points                                                             10.0
+Laps                                                               57.0
+Name: 12, dtype: object",Mercedes,5.0,,89.588736,83.955,12.812738253570597,MEDIUM,1.0,2,0.0,316.0,26.006754,0,409,28.160402684563756,1.2510067114093961
+63,"DriverNumber                                                         63
+BroadcastName                                                 G RUSSELL
+Abbreviation                                                        RUS
+DriverId                                                        russell
+TeamName                                                       Mercedes
+TeamColor                                                        00D7B6
+TeamId                                                         mercedes
+FirstName                                                        George
+LastName                                                        Russell
+FullName                                                 George Russell
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            6.0
+ClassifiedPosition                                                    6
+GridPosition                                                        4.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:48.599000
+Status                                                         Finished
+Points                                                              8.0
+Laps                                                               57.0
+Name: 63, dtype: object",Mercedes,6.0,,89.944561,83.198,12.45305867765819,MEDIUM,1.0,2,0.0,311.0,25.971438,0,409,28.160402684563756,1.2510067114093961
+14,"DriverNumber                                                         14
+BroadcastName                                                  F ALONSO
+Abbreviation                                                        ALO
+DriverId                                                         alonso
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                      Fernando
+LastName                                                         Alonso
+FullName                                                Fernando Alonso
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            7.0
+ClassifiedPosition                                                    7
+GridPosition                                                        8.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:54.045000
+Status                                                         Finished
+Points                                                              6.0
+Laps                                                               57.0
+Name: 14, dtype: object",Aston Martin,7.0,,90.040105,83.94,12.396934769018236,MEDIUM,1.0,2,0.0,307.0,26.160807,0,280,28.160402684563756,1.2510067114093961
+16,"DriverNumber                                                         16
+BroadcastName                                                 C LECLERC
+Abbreviation                                                        LEC
+DriverId                                                        leclerc
+TeamName                                                        Ferrari
+TeamColor                                                        ED1131
+TeamId                                                          ferrari
+FirstName                                                       Charles
+LastName                                                        Leclerc
+FullName                                                Charles Leclerc
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            8.0
+ClassifiedPosition                                                    8
+GridPosition                                                       10.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:56.785000
+Status                                                         Finished
+Points                                                              4.0
+Laps                                                               57.0
+Name: 16, dtype: object",Ferrari,8.0,,90.088175,84.432,12.022259471085304,MEDIUM,1.0,2,0.0,314.0,26.002649,0,406,28.160402684563756,1.2510067114093961
+30,"DriverNumber                                                         30
+BroadcastName                                                  L LAWSON
+Abbreviation                                                        LAW
+DriverId                                                         lawson
+TeamName                                                   Racing Bulls
+TeamColor                                                        6C98FF
+TeamId                                                               rb
+FirstName                                                          Liam
+LastName                                                         Lawson
+FullName                                                    Liam Lawson
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            9.0
+ClassifiedPosition                                                    9
+GridPosition                                                       12.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:00.073000
+Status                                                         Finished
+Points                                                              2.0
+Laps                                                               57.0
+Name: 30, dtype: object",Racing Bulls,9.0,,90.145859,83.971,11.927024988952304,MEDIUM,1.0,2,0.0,308.0,26.010087,0,0,28.160402684563756,1.2510067114093961
+22,"DriverNumber                                                         22
+BroadcastName                                                 Y TSUNODA
+Abbreviation                                                        TSU
+DriverId                                                        tsunoda
+TeamName                                                Red Bull Racing
+TeamColor                                                        4781D7
+TeamId                                                         red_bull
+FirstName                                                          Yuki
+LastName                                                        Tsunoda
+FullName                                                   Yuki Tsunoda
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           10.0
+ClassifiedPosition                                                   10
+GridPosition                                                       15.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:01.770000
+Status                                                         Finished
+Points                                                              1.0
+Laps                                                               57.0
+Name: 22, dtype: object",Red Bull Racing,10.0,,90.175631,84.139,11.818611667063188,MEDIUM,1.0,2,0.0,311.0,25.972877,0,0,28.160402684563756,1.2510067114093961
+23,"DriverNumber                                                         23
+BroadcastName                                                   A ALBON
+Abbreviation                                                        ALB
+DriverId                                                          albon
+TeamName                                                       Williams
+TeamColor                                                        1868DB
+TeamId                                                         williams
+FirstName                                                     Alexander
+LastName                                                          Albon
+FullName                                                Alexander Albon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           11.0
+ClassifiedPosition                                                   11
+GridPosition                                                       14.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:06.931000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               57.0
+Name: 23, dtype: object",Williams,11.0,,90.266175,84.261,11.736085029762458,HARD,1.0,2,0.0,310.0,26.031,0,8,28.160402684563756,1.2510067114093961
+44,"DriverNumber                                                         44
+BroadcastName                                                L HAMILTON
+Abbreviation                                                        HAM
+DriverId                                                       hamilton
+TeamName                                                        Ferrari
+TeamColor                                                        ED1131
+TeamId                                                          ferrari
+FirstName                                                         Lewis
+LastName                                                       Hamilton
+FullName                                                 Lewis Hamilton
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           12.0
+ClassifiedPosition                                                   12
+GridPosition                                                       17.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:17.730000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               57.0
+Name: 44, dtype: object",Ferrari,12.0,,90.455631,84.848,11.8017834058362,SOFT,1.0,2,0.0,312.0,26.117578,0,406,28.160402684563756,1.2510067114093961
+5,"DriverNumber                                                          5
+BroadcastName                                               G BORTOLETO
+Abbreviation                                                        BOR
+DriverId                                                      bortoleto
+TeamName                                                    Kick Sauber
+TeamColor                                                        01C00E
+TeamId                                                           sauber
+FirstName                                                       Gabriel
+LastName                                                      Bortoleto
+FullName                                              Gabriel Bortoleto
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           13.0
+ClassifiedPosition                                                   13
+GridPosition                                                       19.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:24.812000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               57.0
+Name: 5, dtype: object",Kick Sauber,13.0,,90.579877,85.233,11.530520085021216,MEDIUM,1.0,2,0.0,306.0,26.157631,0,0,28.160402684563756,1.2510067114093961
+43,"DriverNumber                              43
+BroadcastName                    F COLAPINTO
+Abbreviation                             COL
+DriverId                           colapinto
+TeamName                              Alpine
+TeamColor                             00A1E8
+TeamId                                alpine
+FirstName                             Franco
+LastName                           Colapinto
+FullName                    Franco Colapinto
+HeadshotUrl                             None
+CountryCode                                 
+Position                                14.0
+ClassifiedPosition                        14
+GridPosition                            20.0
+Q1                                       NaT
+Q2                                       NaT
+Q3                                       NaT
+Time                  0 days 00:00:03.283000
+Status                                Lapped
+Points                                   0.0
+Laps                                    56.0
+Name: 43, dtype: object",Alpine,14.0,,90.7415,85.644,11.597678441669421,HARD,1.0,2,0.0,307.0,26.118517,0,40,28.160402684563756,1.2510067114093961
+31,"DriverNumber                                                         31
+BroadcastName                                                    E OCON
+Abbreviation                                                        OCO
+DriverId                                                           ocon
+TeamName                                                   Haas F1 Team
+TeamColor                                                        9C9FA2
+TeamId                                                             haas
+FirstName                                                       Esteban
+LastName                                                           Ocon
+FullName                                                   Esteban Ocon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           15.0
+ClassifiedPosition                                                   15
+GridPosition                                                       16.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:04.253000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               56.0
+Name: 31, dtype: object",Haas F1 Team,15.0,,89.486509,85.056,8.40725640030512,MEDIUM,1.0,3,-126.608,308.0,26.270392,0,0,28.160402684563756,1.2510067114093961
+10,"DriverNumber                                                         10
+BroadcastName                                                   P GASLY
+Abbreviation                                                        GAS
+DriverId                                                          gasly
+TeamName                                                         Alpine
+TeamColor                                                        00A1E8
+TeamId                                                           alpine
+FirstName                                                        Pierre
+LastName                                                          Gasly
+FullName                                                   Pierre Gasly
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           16.0
+ClassifiedPosition                                                   16
+GridPosition                                                        9.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:04.941000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               56.0
+Name: 10, dtype: object",Alpine,16.0,,90.771107,85.376,12.001948520103756,MEDIUM,1.0,2,0.0,309.0,26.226946,0,40,28.160402684563756,1.2510067114093961
+18,"DriverNumber                                                         18
+BroadcastName                                                  L STROLL
+Abbreviation                                                        STR
+DriverId                                                         stroll
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                         Lance
+LastName                                                         Stroll
+FullName                                                   Lance Stroll
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           17.0
+ClassifiedPosition                                                   17
+GridPosition                                                       18.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               55.0
+Name: 18, dtype: object",Aston Martin,17.0,,91.185509,83.484,12.17187286613528,MEDIUM,1.0,4,0.0,306.0,26.353818,0,280,28.160402684563756,1.2510067114093961
+6,"DriverNumber                                                          6
+BroadcastName                                                  I HADJAR
+Abbreviation                                                        HAD
+DriverId                                                         hadjar
+TeamName                                                   Racing Bulls
+TeamColor                                                        6C98FF
+TeamId                                                               rb
+FirstName                                                         Isack
+LastName                                                         Hadjar
+FullName                                                   Isack Hadjar
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           18.0
+ClassifiedPosition                                                   18
+GridPosition                                                        6.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               55.0
+Name: 6, dtype: object",Racing Bulls,18.0,,90.248092,84.317,12.511910801189611,MEDIUM,1.0,3,0.0,306.0,26.93629,0,0,28.160402684563756,1.2510067114093961
+87,"DriverNumber                                                         87
+BroadcastName                                                 O BEARMAN
+Abbreviation                                                        BEA
+DriverId                                                        bearman
+TeamName                                                   Haas F1 Team
+TeamColor                                                        9C9FA2
+TeamId                                                             haas
+FirstName                                                        Oliver
+LastName                                                        Bearman
+FullName                                                 Oliver Bearman
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           19.0
+ClassifiedPosition                                                    R
+GridPosition                                                       13.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               41.0
+Name: 87, dtype: object",Haas F1 Team,19.0,,93.50956,84.93,14.919924267650927,MEDIUM,1.0,4,-83.198,307.0,26.844317,0,0,28.160402684563756,1.2510067114093961
+27,"DriverNumber                                                         27
+BroadcastName                                              N HULKENBERG
+Abbreviation                                                        HUL
+DriverId                                                     hulkenberg
+TeamName                                                    Kick Sauber
+TeamColor                                                        01C00E
+TeamId                                                           sauber
+FirstName                                                          Nico
+LastName                                                     Hulkenberg
+FullName                                                Nico Hulkenberg
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           20.0
+ClassifiedPosition                                                    R
+GridPosition                                                       11.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                                6.0
+Name: 27, dtype: object",Kick Sauber,20.0,,89.414666,88.139,2.4904481256727027,SOFT,1.0,0,0.0,328.0,25.816,0,0,28.160402684563756,1.2510067114093961
+4,"DriverNumber                                                          4
+BroadcastName                                                  L NORRIS
+Abbreviation                                                        NOR
+DriverId                                                         norris
+TeamName                                                        McLaren
+TeamColor                                                        F47600
+TeamId                                                          mclaren
+FirstName                                                         Lando
+LastName                                                         Norris
+FullName                                                   Lando Norris
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            1.0
+ClassifiedPosition                                                    1
+GridPosition                                                        1.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 01:37:58.574000
+Status                                                         Finished
+Points                                                             25.0
+Laps                                                               71.0
+Name: 4, dtype: object",McLaren,1.0,,82.796816,80.764,3.527706961873834,SOFT,1.0,1,0.0,345.0,21.354704,0,343,50.58827160493828,1.847530864197531
+16,"DriverNumber                                                         16
+BroadcastName                                                 C LECLERC
+Abbreviation                                                        LEC
+DriverId                                                        leclerc
+TeamName                                                        Ferrari
+TeamColor                                                        ED1131
+TeamId                                                          ferrari
+FirstName                                                       Charles
+LastName                                                        Leclerc
+FullName                                                Charles Leclerc
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            2.0
+ClassifiedPosition                                                    2
+GridPosition                                                        2.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:30.324000
+Status                                                         Finished
+Points                                                             18.0
+Laps                                                               71.0
+Name: 16, dtype: object",Ferrari,2.0,,83.223915,81.588,3.2812265509212906,SOFT,1.0,1,0.0,327.0,21.555492,0,406,50.58827160493828,1.847530864197531
+1,"DriverNumber                                                          1
+BroadcastName                                              M VERSTAPPEN
+Abbreviation                                                        VER
+DriverId                                                 max_verstappen
+TeamName                                                Red Bull Racing
+TeamColor                                                        4781D7
+TeamId                                                         red_bull
+FirstName                                                           Max
+LastName                                                     Verstappen
+FullName                                                 Max Verstappen
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            3.0
+ClassifiedPosition                                                    3
+GridPosition                                                        5.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:31.049000
+Status                                                         Finished
+Points                                                             15.0
+Laps                                                               71.0
+Name: 1, dtype: object",Red Bull Racing,3.0,,83.234126,81.108,3.4165583515310396,MEDIUM,1.0,1,0.0,326.0,21.495802,0,0,50.58827160493828,1.847530864197531
+87,"DriverNumber                                                         87
+BroadcastName                                                 O BEARMAN
+Abbreviation                                                        BEA
+DriverId                                                        bearman
+TeamName                                                   Haas F1 Team
+TeamColor                                                        9C9FA2
+TeamId                                                             haas
+FirstName                                                        Oliver
+LastName                                                        Bearman
+FullName                                                 Oliver Bearman
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            4.0
+ClassifiedPosition                                                    4
+GridPosition                                                        9.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:40.955000
+Status                                                         Finished
+Points                                                             12.0
+Laps                                                               71.0
+Name: 87, dtype: object",Haas F1 Team,4.0,,83.373647,80.705,3.938135806620733,SOFT,4.0,2,0.0,323.0,21.476971,0,0,50.58827160493828,1.847530864197531
+81,"DriverNumber                                                         81
+BroadcastName                                                 O PIASTRI
+Abbreviation                                                        PIA
+DriverId                                                        piastri
+TeamName                                                        McLaren
+TeamColor                                                        F47600
+TeamId                                                          mclaren
+FirstName                                                         Oscar
+LastName                                                        Piastri
+FullName                                                  Oscar Piastri
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            5.0
+ClassifiedPosition                                                    5
+GridPosition                                                        7.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:42.065000
+Status                                                         Finished
+Points                                                             10.0
+Laps                                                               71.0
+Name: 81, dtype: object",McLaren,5.0,,83.389281,80.422,3.9916913786481856,SOFT,4.0,2,0.0,326.0,21.550239,0,343,50.58827160493828,1.847530864197531
+12,"DriverNumber                                                         12
+BroadcastName                                               K ANTONELLI
+Abbreviation                                                        ANT
+DriverId                                                      antonelli
+TeamName                                                       Mercedes
+TeamColor                                                        00D7B6
+TeamId                                                         mercedes
+FirstName                                                          Kimi
+LastName                                                      Antonelli
+FullName                                                 Kimi Antonelli
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            6.0
+ClassifiedPosition                                                    6
+GridPosition                                                        6.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:47.837000
+Status                                                         Finished
+Points                                                              8.0
+Laps                                                               71.0
+Name: 12, dtype: object",Mercedes,6.0,,83.470577,80.826,4.138133698254295,SOFT,4.0,2,0.0,332.0,21.558084,0,409,50.58827160493828,1.847530864197531
+63,"DriverNumber                                                         63
+BroadcastName                                                 G RUSSELL
+Abbreviation                                                        RUS
+DriverId                                                        russell
+TeamName                                                       Mercedes
+TeamColor                                                        00D7B6
+TeamId                                                         mercedes
+FirstName                                                        George
+LastName                                                        Russell
+FullName                                                 George Russell
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            7.0
+ClassifiedPosition                                                    7
+GridPosition                                                        4.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:50.287000
+Status                                                         Finished
+Points                                                              6.0
+Laps                                                               71.0
+Name: 63, dtype: object",Mercedes,7.0,,83.505084,80.052,4.0391816807243766,SOFT,4.0,2,0.0,330.0,21.516774,0,409,50.58827160493828,1.847530864197531
+44,"DriverNumber                                                         44
+BroadcastName                                                L HAMILTON
+Abbreviation                                                        HAM
+DriverId                                                       hamilton
+TeamName                                                        Ferrari
+TeamColor                                                        ED1131
+TeamId                                                          ferrari
+FirstName                                                         Lewis
+LastName                                                       Hamilton
+FullName                                                 Lewis Hamilton
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            8.0
+ClassifiedPosition                                                    8
+GridPosition                                                        3.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:56.446000
+Status                                                         Finished
+Points                                                              4.0
+Laps                                                               71.0
+Name: 44, dtype: object",Ferrari,8.0,,83.59183,80.601,5.031249739622823,SOFT,4.0,2,0.0,346.0,21.537845,0,406,50.58827160493828,1.847530864197531
+31,"DriverNumber                                                         31
+BroadcastName                                                    E OCON
+Abbreviation                                                        OCO
+DriverId                                                           ocon
+TeamName                                                   Haas F1 Team
+TeamColor                                                        9C9FA2
+TeamId                                                             haas
+FirstName                                                       Esteban
+LastName                                                           Ocon
+FullName                                                   Esteban Ocon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            9.0
+ClassifiedPosition                                                    9
+GridPosition                                                       11.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:15.464000
+Status                                                         Finished
+Points                                                              2.0
+Laps                                                               71.0
+Name: 31, dtype: object",Haas F1 Team,9.0,,83.85969,81.869,3.8818918862973777,SOFT,1.0,1,0.0,324.0,21.611436,0,0,50.58827160493828,1.847530864197531
+5,"DriverNumber                                                          5
+BroadcastName                                               G BORTOLETO
+Abbreviation                                                        BOR
+DriverId                                                      bortoleto
+TeamName                                                    Kick Sauber
+TeamColor                                                        01C00E
+TeamId                                                           sauber
+FirstName                                                       Gabriel
+LastName                                                      Bortoleto
+FullName                                              Gabriel Bortoleto
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           10.0
+ClassifiedPosition                                                   10
+GridPosition                                                       16.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:16.863000
+Status                                                         Finished
+Points                                                              1.0
+Laps                                                               71.0
+Name: 5, dtype: object",Kick Sauber,10.0,,83.879394,81.121,3.6870629328538658,MEDIUM,1.0,1,0.0,323.0,21.658577,0,0,50.58827160493828,1.847530864197531
+22,"DriverNumber                                                         22
+BroadcastName                                                 Y TSUNODA
+Abbreviation                                                        TSU
+DriverId                                                        tsunoda
+TeamName                                                Red Bull Racing
+TeamColor                                                        4781D7
+TeamId                                                         red_bull
+FirstName                                                          Yuki
+LastName                                                        Tsunoda
+FullName                                                   Yuki Tsunoda
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           11.0
+ClassifiedPosition                                                   11
+GridPosition                                                       10.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:19.048000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 22, dtype: object",Red Bull Racing,11.0,,83.910169,81.486,4.348087339725745,MEDIUM,1.0,1,0.0,328.0,21.679577,0,0,50.58827160493828,1.847530864197531
+23,"DriverNumber                                                         23
+BroadcastName                                                   A ALBON
+Abbreviation                                                        ALB
+DriverId                                                          albon
+TeamName                                                       Williams
+TeamColor                                                        1868DB
+TeamId                                                         williams
+FirstName                                                     Alexander
+LastName                                                          Albon
+FullName                                                Alexander Albon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           12.0
+ClassifiedPosition                                                   12
+GridPosition                                                       17.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:02.450000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               70.0
+Name: 23, dtype: object",Williams,12.0,,84.014628,80.48,3.7266376817133753,HARD,1.0,1,0.0,328.0,21.775685,0,8,50.58827160493828,1.847530864197531
+6,"DriverNumber                                                          6
+BroadcastName                                                  I HADJAR
+Abbreviation                                                        HAD
+DriverId                                                         hadjar
+TeamName                                                   Racing Bulls
+TeamColor                                                        6C98FF
+TeamId                                                               rb
+FirstName                                                         Isack
+LastName                                                         Hadjar
+FullName                                                   Isack Hadjar
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           13.0
+ClassifiedPosition                                                   13
+GridPosition                                                        8.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:06.656000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               70.0
+Name: 6, dtype: object",Racing Bulls,13.0,,84.074714,81.714,3.5893730232163046,MEDIUM,1.0,1,0.0,322.0,21.687828,0,0,50.58827160493828,1.847530864197531
+18,"DriverNumber                                                         18
+BroadcastName                                                  L STROLL
+Abbreviation                                                        STR
+DriverId                                                         stroll
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                         Lance
+LastName                                                         Stroll
+FullName                                                   Lance Stroll
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           14.0
+ClassifiedPosition                                                   14
+GridPosition                                                       19.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:07.035000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               70.0
+Name: 18, dtype: object",Aston Martin,14.0,,84.080128,80.593,4.409375758248861,SOFT,1.0,2,0.0,349.0,21.592414,0,280,50.58827160493828,1.847530864197531
+10,"DriverNumber                                                         10
+BroadcastName                                                   P GASLY
+Abbreviation                                                        GAS
+DriverId                                                          gasly
+TeamName                                                         Alpine
+TeamColor                                                        00A1E8
+TeamId                                                           alpine
+FirstName                                                        Pierre
+LastName                                                          Gasly
+FullName                                                   Pierre Gasly
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           15.0
+ClassifiedPosition                                                   15
+GridPosition                                                       18.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:44.080000
+Status                                                           Lapped
+Points                                                              0.0
+Laps                                                               70.0
+Name: 10, dtype: object",Alpine,15.0,,84.609342,82.271,3.7395098798659316,MEDIUM,1.0,1,0.0,328.0,21.855057,0,40,50.58827160493828,1.847530864197531
+43,"DriverNumber                              43
+BroadcastName                    F COLAPINTO
+Abbreviation                             COL
+DriverId                           colapinto
+TeamName                              Alpine
+TeamColor                             00A1E8
+TeamId                                alpine
+FirstName                             Franco
+LastName                           Colapinto
+FullName                    Franco Colapinto
+HeadshotUrl                             None
+CountryCode                                 
+Position                                16.0
+ClassifiedPosition                        16
+GridPosition                            20.0
+Q1                                       NaT
+Q2                                       NaT
+Q3                                       NaT
+Time                  0 days 00:00:44.376000
+Status                                Lapped
+Points                                   0.0
+Laps                                    70.0
+Name: 43, dtype: object",Alpine,16.0,,84.613571,81.342,3.9146326889028713,HARD,1.0,1,0.0,328.0,21.806757,0,40,50.58827160493828,1.847530864197531
+55,"DriverNumber                                                         55
+BroadcastName                                                   C SAINZ
+Abbreviation                                                        SAI
+DriverId                                                          sainz
+TeamName                                                       Williams
+TeamColor                                                        1868DB
+TeamId                                                         williams
+FirstName                                                        Carlos
+LastName                                                          Sainz
+FullName                                                   Carlos Sainz
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           17.0
+ClassifiedPosition                                                   17
+GridPosition                                                       12.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               67.0
+Name: 55, dtype: object",Williams,17.0,,83.793014,80.098,4.478226449850152,MEDIUM,1.0,3,0.0,331.0,21.516507,0,8,50.58827160493828,1.847530864197531
+14,"DriverNumber                                                         14
+BroadcastName                                                  F ALONSO
+Abbreviation                                                        ALO
+DriverId                                                         alonso
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                      Fernando
+LastName                                                         Alonso
+FullName                                                Fernando Alonso
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           18.0
+ClassifiedPosition                                                    R
+GridPosition                                                       14.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               34.0
+Name: 14, dtype: object",Aston Martin,18.0,,84.903029,81.708,4.5808770794784,SOFT,1.0,2,0.0,326.0,22.011382,0,280,50.58827160493828,1.847530864197531
+27,"DriverNumber                                                         27
+BroadcastName                                              N HULKENBERG
+Abbreviation                                                        HUL
+DriverId                                                     hulkenberg
+TeamName                                                    Kick Sauber
+TeamColor                                                        01C00E
+TeamId                                                           sauber
+FirstName                                                          Nico
+LastName                                                     Hulkenberg
+FullName                                                Nico Hulkenberg
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           19.0
+ClassifiedPosition                                                    R
+GridPosition                                                       13.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               25.0
+Name: 27, dtype: object",Kick Sauber,19.0,,85.00536,83.091,2.4726498754709834,SOFT,1.0,1,0.0,318.0,21.933,0,0,50.58827160493828,1.847530864197531
+30,"DriverNumber                                                         30
+BroadcastName                                                  L LAWSON
+Abbreviation                                                        LAW
+DriverId                                                         lawson
+TeamName                                                   Racing Bulls
+TeamColor                                                        6C98FF
+TeamId                                                               rb
+FirstName                                                          Liam
+LastName                                                         Lawson
+FullName                                                    Liam Lawson
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           20.0
+ClassifiedPosition                                                    R
+GridPosition                                                       15.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                                5.0
+Name: 30, dtype: object",Racing Bulls,20.0,,96.3844,85.124,12.819529449242665,SOFT,1.0,2,0.0,319.0,24.7542,0,0,50.58827160493828,1.847530864197531
+4,"DriverNumber                                                          4
+BroadcastName                                                  L NORRIS
+Abbreviation                                                        NOR
+DriverId                                                         norris
+TeamName                                                        McLaren
+TeamColor                                                        F47600
+TeamId                                                          mclaren
+FirstName                                                         Lando
+LastName                                                         Norris
+FullName                                                   Lando Norris
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            1.0
+ClassifiedPosition                                                    1
+GridPosition                                                        1.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 01:32:01.596000
+Status                                                         Finished
+Points                                                             25.0
+Laps                                                               71.0
+Name: 4, dtype: object",McLaren,1.0,,77.768957,73.04,10.311073108122466,MEDIUM,1.0,2,0.0,313.0,17.872549,0,343,30.69276315789474,1.5098684210526316
+12,"DriverNumber                                                         12
+BroadcastName                                               K ANTONELLI
+Abbreviation                                                        ANT
+DriverId                                                      antonelli
+TeamName                                                       Mercedes
+TeamColor                                                        00D7B6
+TeamId                                                         mercedes
+FirstName                                                          Kimi
+LastName                                                      Antonelli
+FullName                                                 Kimi Antonelli
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            2.0
+ClassifiedPosition                                                    2
+GridPosition                                                        2.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:10.388000
+Status                                                         Finished
+Points                                                             18.0
+Laps                                                               71.0
+Name: 12, dtype: object",Mercedes,2.0,,77.915267,73.123,10.217606831847725,SOFT,4.0,2,0.0,315.0,17.878394,0,409,30.69276315789474,1.5098684210526316
+1,"DriverNumber                                                          1
+BroadcastName                                              M VERSTAPPEN
+Abbreviation                                                        VER
+DriverId                                                 max_verstappen
+TeamName                                                Red Bull Racing
+TeamColor                                                        4781D7
+TeamId                                                         red_bull
+FirstName                                                           Max
+LastName                                                     Verstappen
+FullName                                                 Max Verstappen
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            3.0
+ClassifiedPosition                                                    3
+GridPosition                                                       19.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:10.750000
+Status                                                         Finished
+Points                                                             15.0
+Laps                                                               71.0
+Name: 1, dtype: object",Red Bull Racing,3.0,,77.920366,72.447,10.275613628169,HARD,1.0,3,0.0,316.0,17.701633,0,0,30.69276315789474,1.5098684210526316
+63,"DriverNumber                                                         63
+BroadcastName                                                 G RUSSELL
+Abbreviation                                                        RUS
+DriverId                                                        russell
+TeamName                                                       Mercedes
+TeamColor                                                        00D7B6
+TeamId                                                         mercedes
+FirstName                                                        George
+LastName                                                        Russell
+FullName                                                 George Russell
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            4.0
+ClassifiedPosition                                                    4
+GridPosition                                                        6.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:15.267000
+Status                                                         Finished
+Points                                                             12.0
+Laps                                                               71.0
+Name: 63, dtype: object",Mercedes,4.0,,77.983985,73.097,9.896842033833618,MEDIUM,5.0,2,0.0,316.0,17.741788,0,409,30.69276315789474,1.5098684210526316
+81,"DriverNumber                                                         81
+BroadcastName                                                 O PIASTRI
+Abbreviation                                                        PIA
+DriverId                                                        piastri
+TeamName                                                        McLaren
+TeamColor                                                        F47600
+TeamId                                                          mclaren
+FirstName                                                         Oscar
+LastName                                                        Piastri
+FullName                                                  Oscar Piastri
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            5.0
+ClassifiedPosition                                                    5
+GridPosition                                                        4.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:15.749000
+Status                                                         Finished
+Points                                                             10.0
+Laps                                                               71.0
+Name: 81, dtype: object",McLaren,5.0,,77.990774,72.742,10.375244723030713,MEDIUM,1.0,2,0.0,330.0,17.757084,0,343,30.69276315789474,1.5098684210526316
+87,"DriverNumber                                                         87
+BroadcastName                                                 O BEARMAN
+Abbreviation                                                        BEA
+DriverId                                                        bearman
+TeamName                                                   Haas F1 Team
+TeamColor                                                        9C9FA2
+TeamId                                                             haas
+FirstName                                                        Oliver
+LastName                                                        Bearman
+FullName                                                 Oliver Bearman
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            6.0
+ClassifiedPosition                                                    6
+GridPosition                                                        8.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:29.630000
+Status                                                         Finished
+Points                                                              8.0
+Laps                                                               71.0
+Name: 87, dtype: object",Haas F1 Team,6.0,,78.186281,73.483,9.850869606549027,SOFT,3.0,2,0.0,326.0,17.747084,0,0,30.69276315789474,1.5098684210526316
+30,"DriverNumber                                                         30
+BroadcastName                                                  L LAWSON
+Abbreviation                                                        LAW
+DriverId                                                         lawson
+TeamName                                                   Racing Bulls
+TeamColor                                                        6C98FF
+TeamId                                                               rb
+FirstName                                                          Liam
+LastName                                                         Lawson
+FullName                                                    Liam Lawson
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            7.0
+ClassifiedPosition                                                    7
+GridPosition                                                        7.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:52.642000
+Status                                                         Finished
+Points                                                              6.0
+Laps                                                               71.0
+Name: 30, dtype: object",Racing Bulls,7.0,,78.510394,74.029,9.550107859493934,SOFT,4.0,1,0.0,331.0,17.787169,0,0,30.69276315789474,1.5098684210526316
+6,"DriverNumber                                                          6
+BroadcastName                                                  I HADJAR
+Abbreviation                                                        HAD
+DriverId                                                         hadjar
+TeamName                                                   Racing Bulls
+TeamColor                                                        6C98FF
+TeamId                                                               rb
+FirstName                                                         Isack
+LastName                                                         Hadjar
+FullName                                                   Isack Hadjar
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            8.0
+ClassifiedPosition                                                    8
+GridPosition                                                        5.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:52.873000
+Status                                                         Finished
+Points                                                              4.0
+Laps                                                               71.0
+Name: 6, dtype: object",Racing Bulls,8.0,,78.513647,73.694,9.850016555604057,SOFT,4.0,2,0.0,333.0,17.808436,0,0,30.69276315789474,1.5098684210526316
+27,"DriverNumber                                                         27
+BroadcastName                                              N HULKENBERG
+Abbreviation                                                        HUL
+DriverId                                                     hulkenberg
+TeamName                                                    Kick Sauber
+TeamColor                                                        01C00E
+TeamId                                                           sauber
+FirstName                                                          Nico
+LastName                                                     Hulkenberg
+FullName                                                Nico Hulkenberg
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                            9.0
+ClassifiedPosition                                                    9
+GridPosition                                                       10.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:53.324000
+Status                                                         Finished
+Points                                                              2.0
+Laps                                                               71.0
+Name: 27, dtype: object",Kick Sauber,9.0,,78.52,73.474,9.537003130663516,MEDIUM,1.0,1,0.0,321.0,17.749056,0,0,30.69276315789474,1.5098684210526316
+10,"DriverNumber                                                         10
+BroadcastName                                                   P GASLY
+Abbreviation                                                        GAS
+DriverId                                                          gasly
+TeamName                                                         Alpine
+TeamColor                                                        00A1E8
+TeamId                                                           alpine
+FirstName                                                        Pierre
+LastName                                                          Gasly
+FullName                                                   Pierre Gasly
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           10.0
+ClassifiedPosition                                                   10
+GridPosition                                                        9.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:53.914000
+Status                                                         Finished
+Points                                                              1.0
+Laps                                                               71.0
+Name: 10, dtype: object",Alpine,10.0,,78.528309,73.736,9.701046115300509,SOFT,4.0,2,0.0,330.0,17.660253,0,40,30.69276315789474,1.5098684210526316
+23,"DriverNumber                                                         23
+BroadcastName                                                   A ALBON
+Abbreviation                                                        ALB
+DriverId                                                          albon
+TeamName                                                       Williams
+TeamColor                                                        1868DB
+TeamId                                                         williams
+FirstName                                                     Alexander
+LastName                                                          Albon
+FullName                                                Alexander Albon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           11.0
+ClassifiedPosition                                                   11
+GridPosition                                                       12.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:54.184000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 23, dtype: object",Williams,11.0,,78.532112,72.4,9.684508621724985,MEDIUM,7.0,2,0.0,331.0,17.730577,0,8,30.69276315789474,1.5098684210526316
+31,"DriverNumber                                                         31
+BroadcastName                                                    E OCON
+Abbreviation                                                        OCO
+DriverId                                                           ocon
+TeamName                                                   Haas F1 Team
+TeamColor                                                        9C9FA2
+TeamId                                                             haas
+FirstName                                                       Esteban
+LastName                                                           Ocon
+FullName                                                   Esteban Ocon
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           12.0
+ClassifiedPosition                                                   12
+GridPosition                                                       20.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:54.696000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 31, dtype: object",Haas F1 Team,12.0,,78.539323,73.481,9.938342044504274,HARD,1.0,2,0.0,309.0,17.793352,0,0,30.69276315789474,1.5098684210526316
+55,"DriverNumber                                                         55
+BroadcastName                                                   C SAINZ
+Abbreviation                                                        SAI
+DriverId                                                          sainz
+TeamName                                                       Williams
+TeamColor                                                        1868DB
+TeamId                                                         williams
+FirstName                                                        Carlos
+LastName                                                          Sainz
+FullName                                                   Carlos Sainz
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           13.0
+ClassifiedPosition                                                   13
+GridPosition                                                       15.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:55.420000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 55, dtype: object",Williams,13.0,,78.549521,73.683,9.720451392897871,SOFT,1.0,2,0.0,330.0,17.678887,0,8,30.69276315789474,1.5098684210526316
+14,"DriverNumber                                                         14
+BroadcastName                                                  F ALONSO
+Abbreviation                                                        ALO
+DriverId                                                         alonso
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                      Fernando
+LastName                                                         Alonso
+FullName                                                Fernando Alonso
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           14.0
+ClassifiedPosition                                                   14
+GridPosition                                                       11.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:55.766000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 14, dtype: object",Aston Martin,14.0,,78.554394,73.312,9.765769077283414,HARD,1.0,2,0.0,309.0,17.820816,0,280,30.69276315789474,1.5098684210526316
+43,"DriverNumber                              43
+BroadcastName                    F COLAPINTO
+Abbreviation                             COL
+DriverId                           colapinto
+TeamName                              Alpine
+TeamColor                             00A1E8
+TeamId                                alpine
+FirstName                             Franco
+LastName                           Colapinto
+FullName                    Franco Colapinto
+HeadshotUrl                             None
+CountryCode                                 
+Position                                15.0
+ClassifiedPosition                        15
+GridPosition                            16.0
+Q1                                       NaT
+Q2                                       NaT
+Q3                                       NaT
+Time                  0 days 00:00:57.777000
+Status                              Finished
+Points                                   0.0
+Laps                                    71.0
+Name: 43, dtype: object",Alpine,15.0,,78.582718,72.816,9.816200351871824,MEDIUM,1.0,2,0.0,306.0,17.800563,0,40,30.69276315789474,1.5098684210526316
+18,"DriverNumber                                                         18
+BroadcastName                                                  L STROLL
+Abbreviation                                                        STR
+DriverId                                                         stroll
+TeamName                                                   Aston Martin
+TeamColor                                                        229971
+TeamId                                                     aston_martin
+FirstName                                                         Lance
+LastName                                                         Stroll
+FullName                                                   Lance Stroll
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           16.0
+ClassifiedPosition                                                   16
+GridPosition                                                       14.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:00:58.247000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 18, dtype: object",Aston Martin,16.0,,78.589338,73.094,9.822647379461785,HARD,1.0,2,0.0,308.0,17.77269,0,280,30.69276315789474,1.5098684210526316
+22,"DriverNumber                                                         22
+BroadcastName                                                 Y TSUNODA
+Abbreviation                                                        TSU
+DriverId                                                        tsunoda
+TeamName                                                Red Bull Racing
+TeamColor                                                        4781D7
+TeamId                                                         red_bull
+FirstName                                                          Yuki
+LastName                                                        Tsunoda
+FullName                                                   Yuki Tsunoda
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           17.0
+ClassifiedPosition                                                   17
+GridPosition                                                       17.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                             0 days 00:01:09.176000
+Status                                                         Finished
+Points                                                              0.0
+Laps                                                               71.0
+Name: 22, dtype: object",Red Bull Racing,17.0,,78.743267,72.774,10.540847867710706,HARD,1.0,3,0.0,313.0,17.780112,0,0,30.69276315789474,1.5098684210526316
+44,"DriverNumber                                                         44
+BroadcastName                                                L HAMILTON
+Abbreviation                                                        HAM
+DriverId                                                       hamilton
+TeamName                                                        Ferrari
+TeamColor                                                        ED1131
+TeamId                                                          ferrari
+FirstName                                                         Lewis
+LastName                                                       Hamilton
+FullName                                                 Lewis Hamilton
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           18.0
+ClassifiedPosition                                                    R
+GridPosition                                                       13.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                               37.0
+Name: 44, dtype: object",Ferrari,18.0,,82.764567,73.844,13.350947778550616,SOFT,1.0,4,0.0,329.0,18.406243,0,406,30.69276315789474,1.5098684210526316
+16,"DriverNumber                                                         16
+BroadcastName                                                 C LECLERC
+Abbreviation                                                        LEC
+DriverId                                                        leclerc
+TeamName                                                        Ferrari
+TeamColor                                                        ED1131
+TeamId                                                          ferrari
+FirstName                                                       Charles
+LastName                                                        Leclerc
+FullName                                                Charles Leclerc
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           19.0
+ClassifiedPosition                                                    R
+GridPosition                                                        3.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                                5.0
+Name: 16, dtype: object",Ferrari,19.0,,105.684,79.556,16.030729474980234,MEDIUM,1.0,0,0.0,312.0,23.9368,0,406,30.69276315789474,1.5098684210526316
+5,"DriverNumber                                                          5
+BroadcastName                                               G BORTOLETO
+Abbreviation                                                        BOR
+DriverId                                                      bortoleto
+TeamName                                                    Kick Sauber
+TeamColor                                                        01C00E
+TeamId                                                           sauber
+FirstName                                                       Gabriel
+LastName                                                      Bortoleto
+FullName                                              Gabriel Bortoleto
+HeadshotUrl           https://media.formula1.com/d_driver_fallback_i...
+CountryCode                                                            
+Position                                                           20.0
+ClassifiedPosition                                                    R
+GridPosition                                                       18.0
+Q1                                                                  NaT
+Q2                                                                  NaT
+Q3                                                                  NaT
+Time                                                                NaT
+Status                                                          Retired
+Points                                                              0.0
+Laps                                                                0.0
+Name: 5, dtype: object",Kick Sauber,20.0,,,,,SOFT,1.0,0,0.0,,,0,0,30.69276315789474,1.5098684210526316

@@ -1,4 +1,5 @@
 # Byte-compiled / optimized / DLL files
+cache/
 __pycache__/
 *.py[codz]
 *$py.class
@@ -135,6 +136,7 @@ celerybeat.pid
 *.sage.py
 
 # Environments
+venv/
 .env
 .envrc
 .venv

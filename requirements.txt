@@ -1,0 +1,7 @@
+fastF1
+numpy
+pandas
+streamlit
+scikit-learn
+notebook
+ipykernel
